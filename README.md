@@ -38,17 +38,22 @@ The goal is to explore model performance, compare different approaches and under
 
 ### Results:
 
-| Model               | Accuracy |
-|---------------------|----------|
-| Logistic Regression | XX%      |
-| KNN                 | XX%      |
+| Model               | Accuracy    |
+|---------------------|-------------|
+| Logistic Regression | 98.24%      |
+| KNN                 | 94.73%      |
 
 
 
 ### Sample Output:
 
-Confusion Matrix (Logistic Regression):
+Confusion Matrix (Logistic Regression): 
+[[41  2]
+ [ 1 70]]
 
+Confusion Matrix (KNN):
+[[40  3]
+ [ 3 68]]
 
 
 ### Key Observations
