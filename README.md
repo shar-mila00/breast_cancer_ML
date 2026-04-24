@@ -40,7 +40,7 @@ The goal is to explore model performance, compare different approaches and under
 
 | Model               | Accuracy    |
 |---------------------|-------------|
-| Logistic Regression | 98.24%      |
+| Logistic Regression | 97.36%      |
 | KNN                 | 94.73%      |
 
 
